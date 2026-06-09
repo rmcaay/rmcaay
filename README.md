@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+I'm Riza, pursuing career in technology.
+New here, but I'm doing my best to learn and level up my skills.
+
+
 <!--
 **rmcaay/rmcaay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
